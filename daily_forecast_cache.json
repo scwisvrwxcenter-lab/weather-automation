@@ -1,34 +1,16 @@
 {
-    "updated_at": "2026-11-28T12:33:32.164500-06:00",
-    "date_range": "11/28-12/04",
+    "updated_at": "2026-11-30T17:46:41.577839-06:00",
+    "date_range": "11/30-12/06",
     "forecasts": {
         "Lancaster_WI": {
             "display_name": "Lancaster, WI",
             "region_description": "South-Western Grant County",
             "days": [
                 {
-                    "date": "11/28",
-                    "day_name": "SAT",
-                    "high": 52,
-                    "low": 32,
-                    "precip_prob": 10,
-                    "condition": "Cloudy",
-                    "risk_level": "0/5 Risk"
-                },
-                {
-                    "date": "11/29",
-                    "day_name": "SUN",
-                    "high": 38,
-                    "low": 32,
-                    "precip_prob": 34,
-                    "condition": "Cloudy",
-                    "risk_level": "0/5 Risk"
-                },
-                {
                     "date": "11/30",
                     "day_name": "MON",
-                    "high": 38,
-                    "low": 24,
+                    "high": 44,
+                    "low": 33,
                     "precip_prob": 0,
                     "condition": "Cloudy",
                     "risk_level": "0/5 Risk"
@@ -36,9 +18,9 @@
                 {
                     "date": "12/01",
                     "day_name": "TUE",
-                    "high": 43,
-                    "low": 31,
-                    "precip_prob": 0,
+                    "high": 45,
+                    "low": 32,
+                    "precip_prob": 2,
                     "condition": "Cloudy",
                     "risk_level": "0/5 Risk"
                 },
@@ -46,27 +28,45 @@
                     "date": "12/02",
                     "day_name": "WED",
                     "high": 51,
-                    "low": 34,
-                    "precip_prob": 0,
-                    "condition": "Cloudy",
+                    "low": 39,
+                    "precip_prob": 1,
+                    "condition": "Foggy",
                     "risk_level": "0/5 Risk"
                 },
                 {
                     "date": "12/03",
                     "day_name": "THU",
-                    "high": 52,
-                    "low": 44,
-                    "precip_prob": 22,
+                    "high": 50,
+                    "low": 43,
+                    "precip_prob": 36,
                     "condition": "Cloudy",
                     "risk_level": "0/5 Risk"
                 },
                 {
                     "date": "12/04",
                     "day_name": "FRI",
-                    "high": 45,
-                    "low": 36,
-                    "precip_prob": 46,
+                    "high": 50,
+                    "low": 44,
+                    "precip_prob": 64,
                     "condition": "Rainy",
+                    "risk_level": "0/5 Risk"
+                },
+                {
+                    "date": "12/05",
+                    "day_name": "SAT",
+                    "high": 48,
+                    "low": 40,
+                    "precip_prob": 9,
+                    "condition": "Cloudy",
+                    "risk_level": "0/5 Risk"
+                },
+                {
+                    "date": "12/06",
+                    "day_name": "SUN",
+                    "high": 44,
+                    "low": 32,
+                    "precip_prob": 39,
+                    "condition": "Snowy",
                     "risk_level": "0/5 Risk"
                 }
             ]
@@ -76,28 +76,10 @@
             "region_description": "South-Central Dane County",
             "days": [
                 {
-                    "date": "11/28",
-                    "day_name": "SAT",
-                    "high": 54,
-                    "low": 35,
-                    "precip_prob": 23,
-                    "condition": "Cloudy",
-                    "risk_level": "0/5 Risk"
-                },
-                {
-                    "date": "11/29",
-                    "day_name": "SUN",
-                    "high": 39,
-                    "low": 32,
-                    "precip_prob": 33,
-                    "condition": "Cloudy",
-                    "risk_level": "0/5 Risk"
-                },
-                {
                     "date": "11/30",
                     "day_name": "MON",
-                    "high": 38,
-                    "low": 25,
+                    "high": 43,
+                    "low": 31,
                     "precip_prob": 0,
                     "condition": "Cloudy",
                     "risk_level": "0/5 Risk"
@@ -105,37 +87,55 @@
                 {
                     "date": "12/01",
                     "day_name": "TUE",
-                    "high": 43,
-                    "low": 30,
-                    "precip_prob": 1,
+                    "high": 42,
+                    "low": 31,
+                    "precip_prob": 4,
                     "condition": "Cloudy",
                     "risk_level": "0/5 Risk"
                 },
                 {
                     "date": "12/02",
                     "day_name": "WED",
-                    "high": 50,
-                    "low": 34,
-                    "precip_prob": 1,
-                    "condition": "Cloudy",
+                    "high": 52,
+                    "low": 39,
+                    "precip_prob": 2,
+                    "condition": "Foggy",
                     "risk_level": "0/5 Risk"
                 },
                 {
                     "date": "12/03",
                     "day_name": "THU",
-                    "high": 52,
+                    "high": 53,
                     "low": 44,
-                    "precip_prob": 18,
+                    "precip_prob": 19,
                     "condition": "Cloudy",
                     "risk_level": "0/5 Risk"
                 },
                 {
                     "date": "12/04",
                     "day_name": "FRI",
-                    "high": 45,
-                    "low": 37,
-                    "precip_prob": 47,
+                    "high": 51,
+                    "low": 44,
+                    "precip_prob": 63,
                     "condition": "Rainy",
+                    "risk_level": "0/5 Risk"
+                },
+                {
+                    "date": "12/05",
+                    "day_name": "SAT",
+                    "high": 48,
+                    "low": 42,
+                    "precip_prob": 10,
+                    "condition": "Cloudy",
+                    "risk_level": "0/5 Risk"
+                },
+                {
+                    "date": "12/06",
+                    "day_name": "SUN",
+                    "high": 46,
+                    "low": 35,
+                    "precip_prob": 37,
+                    "condition": "Snowy",
                     "risk_level": "0/5 Risk"
                 }
             ]
@@ -145,47 +145,29 @@
             "region_description": "South-Eastern Milwaukee County",
             "days": [
                 {
-                    "date": "11/28",
-                    "day_name": "SAT",
-                    "high": 52,
-                    "low": 34,
-                    "precip_prob": 21,
-                    "condition": "Cloudy",
-                    "risk_level": "0/5 Risk"
-                },
-                {
-                    "date": "11/29",
-                    "day_name": "SUN",
-                    "high": 43,
-                    "low": 31,
-                    "precip_prob": 69,
-                    "condition": "Cloudy",
-                    "risk_level": "0/5 Risk"
-                },
-                {
                     "date": "11/30",
                     "day_name": "MON",
                     "high": 39,
-                    "low": 28,
-                    "precip_prob": 3,
-                    "condition": "Partly Sunny",
+                    "low": 29,
+                    "precip_prob": 0,
+                    "condition": "Cloudy",
                     "risk_level": "0/5 Risk"
                 },
                 {
                     "date": "12/01",
                     "day_name": "TUE",
-                    "high": 44,
-                    "low": 35,
-                    "precip_prob": 1,
+                    "high": 42,
+                    "low": 29,
+                    "precip_prob": 3,
                     "condition": "Cloudy",
                     "risk_level": "0/5 Risk"
                 },
                 {
                     "date": "12/02",
                     "day_name": "WED",
-                    "high": 50,
-                    "low": 39,
-                    "precip_prob": 1,
+                    "high": 52,
+                    "low": 37,
+                    "precip_prob": 3,
                     "condition": "Cloudy",
                     "risk_level": "0/5 Risk"
                 },
@@ -201,9 +183,27 @@
                 {
                     "date": "12/04",
                     "day_name": "FRI",
-                    "high": 48,
-                    "low": 42,
-                    "precip_prob": 48,
+                    "high": 51,
+                    "low": 46,
+                    "precip_prob": 75,
+                    "condition": "Rainy",
+                    "risk_level": "0/5 Risk"
+                },
+                {
+                    "date": "12/05",
+                    "day_name": "SAT",
+                    "high": 51,
+                    "low": 45,
+                    "precip_prob": 15,
+                    "condition": "Drizzle",
+                    "risk_level": "0/5 Risk"
+                },
+                {
+                    "date": "12/06",
+                    "day_name": "SUN",
+                    "high": 46,
+                    "low": 44,
+                    "precip_prob": 43,
                     "condition": "Rainy",
                     "risk_level": "0/5 Risk"
                 }
